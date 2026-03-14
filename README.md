@@ -17,12 +17,48 @@ Tested locally with:
 - Python 3.12.4
 - Python 3.14.3
 
+## Install Python 3.12 and 3.14 (macOS with Homebrew)
+Install both versions:
+
+```bash
+brew install python@3.12 python@3.14
+```
+
+Verify versions:
+
+```bash
+python3.12 --version
+python3.14 --version
+```
+
+## Create Environments (Optional, Recommended)
+Create two virtual environments in the repo:
+
+```bash
+cd /Users/manishtiwari/Desktop/VSC/PythonTStringsDemo/pep750-template-strings-demo
+python3.12 -m venv .venv312
+python3.14 -m venv .venv314
+```
+
+Activate a venv when you want to run that version:
+
+```bash
+source .venv312/bin/activate
+python --version
+deactivate
+
+source .venv314/bin/activate
+python --version
+deactivate
+```
+
 ## Setup (VS Code)
 1. Open this folder in VS Code.
 2. Install the Python extension if needed.
 3. Use the interpreter selector to pick:
-   - Python 3.12 for `fstring_demo.py`
-   - Python 3.14 for `tstring_demo.py` and `template_structure_demo.py`
+   - `.venv312` (or Python 3.12) for `fstring_demo.py`
+   - `.venv314` (or Python 3.14) for `tstring_demo.py` and `template_structure_demo.py`
+4. Optional: create tasks or launch configurations per interpreter.
 
 ## How to Run
 From the repo root:
