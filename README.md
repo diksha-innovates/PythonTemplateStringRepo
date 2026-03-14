@@ -21,22 +21,22 @@ Tested locally with:
 1. Open this folder in VS Code.
 2. Install the Python extension if needed.
 3. Use the interpreter selector to pick:
-   - Python 3.12 for `python312/fstring_demo.py`
-   - Python 3.14 for `python314/*` demos
+   - Python 3.12 for `fstring_demo.py`
+   - Python 3.14 for `tstring_demo.py` and `template_structure_demo.py`
 
 ## How to Run
 From the repo root:
 
 ```bash
-python3.12 python312/fstring_demo.py
-python3.14 python314/tstring_demo.py
-python3.14 python314/template_structure_demo.py
+python3.12 fstring_demo.py
+python3.14 tstring_demo.py
+python3.14 template_structure_demo.py
 ```
 
 ## Expected Outputs (Verified)
 These outputs were captured using Python 3.12.4 and 3.14.3.
 
-### `python312/fstring_demo.py`
+### `fstring_demo.py`
 ```
 NORMAL STRING (no interpolation):
 Hello, {name}. You bought {count} items.
@@ -54,7 +54,7 @@ F-STRING RESULT TYPE:
 <class 'str'> -> ASHA has 4 items now.
 ```
 
-### `python314/tstring_demo.py`
+### `tstring_demo.py`
 ```
 T-STRING (template object, not a str):
 Template(strings=('Hello, ', '. You bought ', ' items.'), interpolations=(Interpolation('Asha', 'name', None, ''), Interpolation(3, 'count', None, '')))
@@ -69,7 +69,7 @@ Template(strings=('Total = ', ''), interpolations=(Interpolation(59.985, 'count 
 Type: <class 'string.templatelib.Template'>
 ```
 
-### `python314/template_structure_demo.py`
+### `template_structure_demo.py`
 ```
 TEMPLATE OBJECT:
 Template(strings=('Hello, ', '! Total = ', ''), interpolations=(Interpolation('Asha', 'name', None, ''), Interpolation(59.985, 'count * price', None, '')))
